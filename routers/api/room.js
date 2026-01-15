@@ -20,6 +20,8 @@ router.get(
   }
 );
 
+/// new changes what i am making on it to show them 
+
 // Get all rooms
 router.get(
   "/all",
